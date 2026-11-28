@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi, I'm Harshitha Sreeram 👋
 
-<!--
-**harshithasreeram05-oss/harshithasreeram05-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in software development and building web applications that solve real-world problems. I enjoy learning new technologies, exploring programming, and turning ideas into practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🪨 RockShield
+A precautionary web application that uses rainfall and precipitation measurements with JavaScript logic to indicate potential rockslide risks in a searched area.  
+*Note: This is an awareness-based project, not an official warning system.*
+
+### 🎓 Exam Vault
+A student-focused web platform designed to make previous question papers easily accessible and help students prepare for exams.
+
+**Tech Stack:** React, Vite, JavaScript, Node.js, Express, MongoDB
+
+### 🌾 Fresh on Wheels
+A group project focused on helping farmers store their agricultural produce without middlemen or storage fees, aiming to make crop storage more accessible to farmers.
+
+## 💻 Technologies & Skills
+
+- Java
+- JavaScript
+- React
+- HTML
+- CSS
+- Node.js
+- Express
+- MongoDB
+- Git & GitHub
+
+## 📚 Currently Learning
+
+- Java
+- Full Stack Web Development
+- Problem Solving
+
+## 🎯 Goals
+
+- Strengthen my programming fundamentals
+- Build more real-world projects
+- Improve my web development skills
+- Explore new technologies and grow as a developer
+
+---
+
+✨ *Learning, building, and improving one project at a time.*
