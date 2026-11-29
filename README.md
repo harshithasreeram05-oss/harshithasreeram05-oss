@@ -1,9 +1,4 @@
-![GitHub Banner](./Banner.png)
-<p align="center">
-  <a href="https://my-portfolio-delta-pied-94.vercel.app">
-    <strong>🌐 Visit My Portfolio</strong>
-  </a>
-</p>
+
 
 # Hi, I'm Harshitha Sreeram 👋
 
