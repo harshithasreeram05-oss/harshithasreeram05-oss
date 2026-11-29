@@ -1,4 +1,4 @@
-
+![GitHub Banner](./Banner.png)
 
 # Hi, I'm Harshitha Sreeram 👋
 
